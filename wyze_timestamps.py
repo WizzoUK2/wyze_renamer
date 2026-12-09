@@ -221,6 +221,7 @@ def main():
         use_mtime_fallback=args.use_mtime_fallback
     )
 
-main()
+if __name__ == "__main__":
+    main()
 
 
